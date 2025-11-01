@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I'm Siddhi Shetty
 
-<!--
-**siddhishetty19/siddhishetty19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Python skilled | 💡 Aspiring Data Scientist | Data Analytics
 
-Here are some ideas to get you started:
+## About
+- Currently learning Python fundamentals, OOP, and small projects.
+- Building mini-projects to practice: bank system, employee manager.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Pinned Repos
+See my pinned repos below — I keep beginner files, assignments, and mini-projects.
+
+## Skills
+Python · OOPs · Git · GitHub · NumPy · 
+
+## Contact
+[LinkedIn](www.linkedin.com/in/siddhishetty1911) · [Email](siddhishetty2004@gmail.com)
